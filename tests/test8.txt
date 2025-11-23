@@ -1,0 +1,5 @@
+(x ^ y) -> z
+x -> w
+w -> b
+-y
+por lo tanto z

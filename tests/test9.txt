@@ -1,0 +1,5 @@
+m -> n
+n -> o
+m v p
+p -> -o
+por lo tanto o

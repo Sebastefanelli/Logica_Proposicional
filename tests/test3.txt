@@ -1,0 +1,6 @@
+m -> (n ^ o)
+n -> p
+o -> (q ^ r)
+p -> s
+m
+por lo tanto s ^ q ^ r

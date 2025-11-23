@@ -1,0 +1,6 @@
+(a ^ b) -> c
+c -> (d ^ e)
+a
+b
+e -> f
+por lo tanto d ^ f
