@@ -105,10 +105,10 @@ por lo tanto p
 
 ### Argumento Complejo
 ```
-(p ^ q) -> r
--r
-p
-por lo tanto -q
+a v b
+-a
+b -> (g ^ d)
+por lo tanto g
 ```
 
 ## Estructura del Proyecto
